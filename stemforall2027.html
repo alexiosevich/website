@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the University of Rochester StemForAll 2027 summer research program and its first pipeline project in retail analytics.">
+  <title>StemForAll 2027 | University of Rochester</title>
+  <link rel="canonical" href="https://alexiosevich.com/stemforall2027.html">
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body { margin: 0; background: #eee; color: #111; font: 1rem/1.55 Arial, Helvetica, sans-serif; }
+    .page { max-width: 70rem; margin: 0 auto; padding: 1.5rem 2.375rem 2rem; background: white; }
+    header { text-align: center; }
+    h1, h2 { color: #8b0000; }
+    h1 { margin: 1rem 0 .25rem; font-size: clamp(1.9rem, 4vw, 2.5rem); line-height: 1.16; }
+    h2 { margin: 2rem 0 .75rem; padding-bottom: .3rem; border-bottom: 2px solid #ddd; font-size: 1.5rem; line-height: 1.25; }
+    h3 { margin: 1.65rem 0 .35rem; color: #333; font-size: 1.2rem; }
+    h4 { margin: 0; font-size: 1rem; }
+    p { margin: .4rem 0 .85rem; }
+    a { color: #003399; }
+    a:focus-visible { outline: 3px solid #145b89; outline-offset: 3px; }
+    .tagline { margin: .45rem 0 1rem; color: #333; font-size: 1.3rem; }
+    .illustration { display: block; width: 19.8125rem; max-width: 100%; height: auto; margin: 0 auto 1rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
+    .button { padding: .55rem 1rem; border-radius: 3px; color: white; background: #8b0000; font-weight: bold; text-decoration: none; }
+    .button:visited { color: white; }
+    .button:hover { background: #680000; text-decoration: underline; }
+    .lead { font-size: 1.125rem; }
+    .project-heading { margin-top: 2rem; }
+    .project-label { margin-bottom: .3rem; font-weight: bold; color: #555; }
+    .project-heading h2 { margin-top: 0; }
+    .case { background: #f3f6f8; border-left: 5px solid #8b0000; padding: .9rem 1rem; }
+    .questions { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; border: 1px solid #ccc; background: #ccc; }
+    .questions > div { padding: .9rem 1rem; background: white; }
+    .questions p { margin: .25rem 0 0; }
+    footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: .9rem; color: #444; }
+    footer a { display: inline-block; }
+    @media (max-width: 44rem) {
+      .page { padding: 1rem 1.125rem 1.5rem; }
+      .questions { grid-template-columns: 1fr; }
+      .tagline { font-size: 1.125rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>University of Rochester StemForAll 2027</h1>
+      <p class="tagline">Summer research for Rochester-area undergraduates and advanced high school students</p>
+      <img class="illustration" src="spongebobstemforall.jpg" width="317" height="159" alt="SpongeBob reading a book, the StemForAll program illustration">
+      <nav class="actions" aria-label="Program links">
+        <a class="button" href="#retail">Retail analytics project</a>
+        <a class="button" href="#participation">Participation</a>
+        <a class="button" href="undergraduateresearch.html#archive">Previous programs</a>
+      </nav>
+    </header>
+
+    <main>
+      <section aria-labelledby="program">
+        <h2 id="program">How StemForAll will work in 2027</h2>
+        <p class="lead">This summer, most of our work will take place in large pipeline projects. Students will work in small groups on different parts of the same problem. Each group will have others counting on its results.</p>
+        <p>Our first project is in retail analytics. A conversation with a retailer sets the mathematical question. The answer has to work on the retailer’s data, and someone has to explain what the forecast is good for. Additional pipeline projects are in preparation.</p>
+      </section>
+
+      <section aria-labelledby="retail">
+        <div class="project-heading">
+          <p class="project-label">First pipeline project</p>
+          <h2 id="retail">Mathematics, business and operations research in retail analytics</h2>
+        </div>
+        <p class="case">Suppose a grocer asks how many cartons of milk each store is likely to sell next week. Several weeks are missing from the sales records. Some stores sell only a few cartons at a time. Would we do better forecasting each store separately, or forecasting sales for the whole chain and dividing the total among the stores?</p>
+
+        <h3>Business</h3>
+        <p>How do we approach a prospective client? Students will practice opening that conversation and finding out what decision the client faces, what records are available, and how far ahead the forecast must look. They will prepare a short client presentation using the forecasts they tested. They will also write an advertisement for the analytics package that gives another retailer a concrete reason to try it.</p>
+
+        <h3>Mathematics</h3>
+        <div class="questions">
+          <div>
+            <h4>Filling gaps in a time series</h4>
+            <p>A week with no sales and a week with no record look alike in some files. Once we know which entries are missing, how should we estimate them? Students will test imputation methods by hiding known observations and measuring how well they recover them.</p>
+          </div>
+          <div>
+            <h4>Determining forecastability</h4>
+            <p>Can we tell from the sales history which forecasts are likely to be reliable? We will compare measures of variability with Fourier methods that look for recurring patterns, then check what each measure predicts about errors on later weeks.</p>
+          </div>
+          <div>
+            <h4>Dynamic aggregation</h4>
+            <p>Pooling sales can make the total easier to forecast. The grocer still needs a number for each store. We will study when pooling reduces error at the store level and design algorithms that choose which series to combine and how to divide the forecast among them.</p>
+          </div>
+          <div>
+            <h4>Using large language models efficiently</h4>
+            <p>Where does a large language model earn its cost? For a task such as explaining an unusual forecast, students will compare the model’s work with a simpler procedure and test how much information the model needs. The aim is to use fewer calls and fewer tokens while meeting the same standard of accuracy.</p>
+          </div>
+        </div>
+
+        <h3>Operations research</h3>
+        <p>Students will build a pipeline that accepts a client’s time series and returns forecasts at the level the client requested. It will check the records, estimate missing values, and use the forecastability analysis to decide which series to send to a forecasting engine individually and which to pool. For pooled series, the pipeline must turn the engine’s forecast back into forecasts for individual products or stores.</p>
+        <p>Before presenting the results, we will run the entire pipeline as if we were forecasting from several dates in the past. At each date we can use only the records available then. Comparing the forecasts with the sales that followed will tell us whether the package improves on a simple rule, such as using last week’s sales, and where the client should expect larger errors.</p>
+      </section>
+
+      <section aria-labelledby="participation">
+        <h2 id="participation">Participation and program updates</h2>
+        <p>StemForAll brings Rochester-area undergraduate and advanced high school students into research groups with faculty and graduate students. For questions about participating in the 2027 program or contributing a retail forecasting problem, contact Alex Iosevich at <a href="mailto:alex.iosevich@rochester.edu">alex.iosevich@rochester.edu</a>.</p>
+        <p>Summer dates, registration information and descriptions of the other pipeline projects will appear here as they become available.</p>
+      </section>
+    </main>
+
+    <footer>
+      <a href="stemforall2026.html">StemForAll 2026</a> &middot;
+      <a href="programs.html">Programs and outreach</a> &middot;
+      <a href="index.html">Alex Iosevich’s home page</a>
+    </footer>
+  </div>
+</body>
+</html>
