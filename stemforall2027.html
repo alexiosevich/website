@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore the University of Rochester StemForAll 2027 summer research program and its first pipeline project in retail analytics.">
+  <meta name="description" content="Apply to StemForAll 2027 at the University of Rochester. Graduate students, undergraduates and advanced high school students can join research projects in retail analytics, EEG analysis and mathematics.">
   <title>StemForAll 2027 | University of Rochester</title>
   <link rel="canonical" href="https://alexiosevich.com/stemforall2027.html">
   <style>
@@ -27,6 +27,15 @@
     .button:visited { color: white; }
     .button:hover { background: #680000; text-decoration: underline; }
     .lead { font-size: 1.125rem; }
+    .application { margin-top: 1.75rem; padding: 1.1rem 1.3rem; border: 1px solid #d6b95f; border-left: 5px solid #8b0000; background: #fff8e4; }
+    .application h2 { margin-top: 0; border: 0; }
+    .application .button { display: inline-block; }
+    .project-intro { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 1.5rem; }
+    .project-intro .case { margin-top: 0; }
+    .project-intro h3 { margin-top: 1rem; }
+    .project-intro figure { margin: 0; }
+    .project-intro img { display: block; width: 100%; height: auto; border-radius: 3px; }
+    .project-intro figcaption { font-size: .9rem; line-height: 1.4; color: #454545; margin: .4rem 0 0; }
     .project-heading { margin-top: 2rem; }
     .project-label { margin-bottom: .3rem; font-weight: bold; color: #555; }
     .project-heading h2 { margin-top: 0; }
@@ -38,7 +47,8 @@
     footer a { display: inline-block; }
     @media (max-width: 44rem) {
       .page { padding: 1rem 1.125rem 1.5rem; }
-      .questions { grid-template-columns: 1fr; }
+      .questions, .project-intro { grid-template-columns: 1fr; }
+      .project-intro { gap: .5rem; }
       .tagline { font-size: 1.125rem; }
     }
   </style>
@@ -47,20 +57,28 @@
   <div class="page">
     <header>
       <h1>University of Rochester StemForAll 2027</h1>
-      <p class="tagline">Summer research for Rochester-area undergraduates and advanced high school students</p>
+      <p class="tagline">Summer research for Rochester-area graduate students, undergraduates and advanced high school students</p>
       <img class="illustration" src="spongebobstemforall.jpg" width="317" height="159" alt="SpongeBob reading a book, the StemForAll program illustration">
       <nav class="actions" aria-label="Program links">
-        <a class="button" href="#retail">Retail analytics project</a>
-        <a class="button" href="#participation">Participation</a>
+        <a class="button" href="#apply">How to Apply</a>
+        <a class="button" href="#retail">Retail analytics</a>
+        <a class="button" href="#medical">Medical data</a>
         <a class="button" href="undergraduateresearch.html#archive">Previous programs</a>
       </nav>
     </header>
 
     <main>
+      <section class="application" aria-labelledby="apply">
+        <h2 id="apply">How to Apply</h2>
+        <p>Graduate students, undergraduates and advanced high school students are welcome to apply. Sign in to the Google Form, tell us which projects interest you, and upload an unofficial transcript. You can apply even if this will be your first research project.</p>
+        <p><strong>Full in-person attendance is required.</strong> Apply only if you can be at the University of Rochester on all ten weekdays of the active phase, <strong>July 26–30 and August 2–6, 2027</strong>. Preparatory work before July 26 will take place online through Zoom and Discord.</p>
+        <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfkm5NHwuzgaCk7micO148pc26Vj4nBLRDKs45bGcrm3lAD1A/viewform?usp=publish-editor">Apply to StemForAll 2027</a>
+      </section>
+
       <section aria-labelledby="program">
         <h2 id="program">How StemForAll will work in 2027</h2>
-        <p class="lead">This summer, most of our work will take place in large pipeline projects. Students will work in small groups on different parts of the same problem. Each group will have others counting on its results.</p>
-        <p>Our first project is in retail analytics. A conversation with a retailer sets the mathematical question. The answer has to work on the retailer’s data, and someone has to explain what the forecast is good for. Additional pipeline projects are in preparation.</p>
+        <p class="lead">Most of StemForAll 2027 will consist of large pipeline projects. Several groups will work on different parts of a common problem, from the first look at the data to a forecast or a test of a mathematical idea. There will also be smaller theoretical projects for students who would like to concentrate on a mathematical question.</p>
+        <p>Graduate students will take part in two ways. Some will serve as instructors. Others will join research groups as participants, working on the same problems as undergraduates and advanced high school students. Faculty, postdocs and students at all three levels will work together throughout the program.</p>
       </section>
 
       <section aria-labelledby="retail">
@@ -68,10 +86,18 @@
           <p class="project-label">First pipeline project</p>
           <h2 id="retail">Mathematics, business and operations research in retail analytics</h2>
         </div>
-        <p class="case">Suppose a grocer asks how many cartons of milk each store is likely to sell next week. Several weeks are missing from the sales records. Some stores sell only a few cartons at a time. Would we do better forecasting each store separately, or forecasting sales for the whole chain and dividing the total among the stores?</p>
+        <div class="project-intro">
+          <div>
+            <p class="case">Suppose a grocer asks how many cartons of milk each store is likely to sell next week. Several weeks are missing from the sales records. Some stores sell only a few cartons at a time. Would we do better forecasting each store separately, or forecasting sales for the whole chain and dividing the total among the stores?</p>
 
-        <h3>Business</h3>
-        <p>How do we approach a prospective client? Students will practice opening that conversation and finding out what decision the client faces, what records are available, and how far ahead the forecast must look. They will prepare a short client presentation using the forecasts they tested. They will also write an advertisement for the analytics package that gives another retailer a concrete reason to try it.</p>
+            <h3>Business</h3>
+            <p>How do we approach a prospective client? Students will practice opening that conversation and finding out what decision the client faces, what records are available, and how far ahead the forecast must look. They will prepare a short client presentation using the forecasts they tested. They will also write an advertisement for the analytics package that gives another retailer a concrete reason to try it.</p>
+          </div>
+          <figure>
+            <img src="stemforall2027-retail.png" width="1024" height="680" alt="Weekly sales lead to a forecast of 100 cartons, divided into 60 for store A and 40 for store B.">
+            <figcaption>Simulated weekly sales. How should the grocer divide next week’s forecast between the two stores?</figcaption>
+          </figure>
+        </div>
 
         <h3>Mathematics</h3>
         <div class="questions">
@@ -98,10 +124,31 @@
         <p>Before presenting the results, we will run the entire pipeline as if we were forecasting from several dates in the past. At each date we can use only the records available then. Comparing the forecasts with the sales that followed will tell us whether the package improves on a simple rule, such as using last week’s sales, and where the client should expect larger errors.</p>
       </section>
 
+      <section aria-labelledby="medical">
+        <div class="project-heading">
+          <p class="project-label">Second pipeline project</p>
+          <h2 id="medical">Finding seizures in EEG recordings</h2>
+        </div>
+        <div class="project-intro">
+          <div>
+            <p class="case">An electroencephalogram (EEG) records electrical activity over time. Suppose we cover up the intervals that an expert has marked as seizures. Can we find them again by measuring how the shape of the signal changes?</p>
+            <h3>From a recording to a mathematical question</h3>
+            <p>The <a href="stemforall2026.html">2026 group</a> asked whether changes in fractal dimension could help identify seizures. This year students will build a pipeline around that question. One group will organize the recording channels and mark gaps. Their common time scale will allow every group to trace a result back to the original signal.</p>
+          </div>
+          <figure>
+            <img src="stemforall2027-eeg.png" width="1024" height="680" alt="A simulated EEG trace with three overlapping time windows labeled A, B and C. Each window supplies a local estimate of fractal dimension.">
+            <figcaption>A simulated signal. Each window shares part of the recording with its neighbor, so students can follow a change as it unfolds.</figcaption>
+          </figure>
+        </div>
+        <h3>What changes from one window to the next?</h3>
+        <p>Students will estimate fractal dimension on short, overlapping pieces of each trace. The idea is to measure how much new detail appears when we look at a signal on a finer scale. We will study how the distribution of these estimates changes across a recording, how much the answer depends on window length, and how our estimates compare with established multifractal methods.</p>
+        <h3>Putting the detector to the test</h3>
+        <p>The final group will use those measurements to flag candidate intervals and display them on a timeline. The <a href="https://www.physionet.org/content/chbmit/1.0.0/">CHB-MIT Scalp EEG Database</a> includes recordings with annotated seizure times. On patients held out while developing the method, students will count how many marked seizures it finds and how many false alarms it raises per hour. Looking at missed events and false alarms will give the mathematics group concrete examples to explain.</p>
+      </section>
+
       <section aria-labelledby="participation">
-        <h2 id="participation">Participation and program updates</h2>
-        <p>StemForAll brings Rochester-area undergraduate and advanced high school students into research groups with faculty and graduate students. For questions about participating in the 2027 program or contributing a retail forecasting problem, contact Alex Iosevich at <a href="mailto:alex.iosevich@rochester.edu">alex.iosevich@rochester.edu</a>.</p>
-        <p>Summer dates, registration information and descriptions of the other pipeline projects will appear here as they become available.</p>
+        <h2 id="participation">Questions about the program?</h2>
+        <p>For questions about a project or about participating in StemForAll, contact Alex Iosevich at <a href="mailto:alex.iosevich@rochester.edu">alex.iosevich@rochester.edu</a>. Additional project descriptions will appear here as they become available.</p>
       </section>
     </main>
 
